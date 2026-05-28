@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FirstAidBasics</title>
+   <!-- link to font awesome for inserting icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <!-- lets link google font for inserting font families -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <!-- link to css file-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <!-- now insert first aid kit icons here -->
+                 <i class="fa-sharp-duotone fa-solid fa-kit-medical logo-icon"></i>
+                <div class="logo-text">First<span>Aid</span>Basics<span></span></div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about-firstaid">First Aid</a></li>
+                    <li><a href="#steps">Steps to First Aid</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-buttons">
+                <a href="#medkit" class="btn btn-secondary">Explore First Aid Kit</a>
+                <a href="#cpr" class="btn btn-primary">CPR Guide</a>
+                <a href="#hotlines" class="btn btn-hotlines">Emergency Hotlines</a>
+            </div>
+        </div>
+     </header>
+
+     <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <h1 class="hero-title">Don't Be Afraid, <br><span>Learn First Aid</span></h1>
+                <p class="hero-text">In just 4 minutes, an injury can become much more serious. 
+    While waiting for help, giving first aid can protect the injured person, reduce pain, and prevent the situation from getting worse. 
+    On average, the fastest ambulance response time can be as quick as 4 minutes—but in an emergency, every second matters.</p>
+                <div class="hero-buttons">
+                    <a href="#about-firstaid" class="btn btn-start">Start Learning</a>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- About FirstAid Section -->
+<section class="about-firstaid" id="about-firstaid">
+
+    <div class="container">
+
+        <div class="about-block">
+            <h2 class="section-title">What is First Aid?</h2>
+            <p class="section-description">
+                First aid is the initial helping action or medical care you may receive if you have an acute injury or illness (Clinic, 2025).
+                It significantly helps reduce the escalation of a sudden injury or illness. Knowing how to use the items in a first aid kit and how to properly apply first aid is an important skill that can help save lives.
+            </p>
+        </div>
+
+        <div class="section-label">
+            <h2 class="section-title">Why is First Aid Important?</h2>
+            <p class="section-description">
+                Remember, an emergency can happen anywhere, at any time, sometimes when you least expect it.
+                Knowing First Aid prepares you to respond when minutes—even seconds—matter.
+                While it may be something as simple as properly caring for cuts and scrapes, it can also be a lifesaving tool that keeps someone alive until help arrives (Red Cross Training & Certification, 2025).
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+      <!-- 3D Medkit Section -->
+        <section class="medkit-section" id="medkit">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-subtitle">Interactive Guide</div>
+                    <h2 class="section-title">Inside a First Aid Kit</h2>
+                    <p class="section-description">Hover to highlight -- click to learn</p>
+                </div>
+                <div class="medkit-wrapper">
+                    <div class="kit-outer">
+                        <div class="kit-handle-bar"></div>
+                        <div class="kit-body">
+                            <div class="kit-lid">
+                                <div class="kit-lid-cross"></div>
+                                <div class="kit-lid-text">First Aid Kit</div>
+                                <div class="kit-lid-clasp">
+                                    <div class="kit-lid-clasp-hole"></div>
+                                </div>
+                            </div>
+                            <div class="kit-divider"></div>
+                            <div class="kit-contents">
+<!-- ROW 1: Wound Care -->
+<div>
+    <div class="kit-row-label">Wound Care</div>
+        <div class="kit-row">
+        <div class="kit-item"
+        data-name="Adhesive Bandages"
+        data-desc="Sterile strips that cover small cuts and scrapes."
+        data-icon="&#x1FA79;">
+        <span class="kit-item-icon">&#x1FA79;</span>
+        <span class="kit-item-label">Bandages</span>
+        </div>
+            <div class="kit-item"
+            data-name="Gauze Pads"
+            data-desc="Sterile pads placed over wounds to absorb blood."
+            data-icon="&#x1F7EB;">
+            <span class="kit-item-icon">&#x1F7EB;</span>
+            <span class="kit-item-label">Gauze Pads</span>
+            </div>
+                <div class="kit-item"
+                data-name="Rolled Gauze"
+                data-desc="Flexible gauze to wrap and secure dressings on limbs."
+                data-icon="&#x1F95B;">
+                <span class="kit-item-icon">&#x1F95B;</span>
+                <span class="kit-item-label">Rolled Gauze</span>
+                </div>
+                    <div class="kit-item"
+                    data-name="Medical Tape"
+                    data-desc="Hypoallergenic tape to hold dressings in place."
+                    data-icon="&#x1F535;">
+                    <span class="kit-item-icon">&#x1F535;</span>
+                    <span class="kit-item-label">Med Tape</span>
+                    </div>
+                        <div class="kit-item"
+                        data-name="Butterfly Strips"
+                        data-desc="Closure strips to pull deep laceration edges together."
+                        data-icon="&#x1F7E1;">
+                        <span class="kit-item-icon">&#x1F7E1;</span>
+                        <span class="kit-item-label">Butterfly</span>
+                        </div>
+    </div>
+</div>
+
+<!-- ROW 2: Cleaning -->
+<div>
+    <div class="kit-row-label">Cleaning &amp; Sterilisation</div>
+        <div class="kit-row">
+            <div class="kit-item"
+            data-name="Antiseptic Wipes"
+            data-desc="Alcohol wipes that kill bacteria around wounds."
+            data-icon="&#x1F9F4;">
+            <span class="kit-item-icon">&#x1F9F4;</span>
+            <span class="kit-item-label">Antiseptic</span>
+            </div>
+            <div class="kit-item"
+            data-name="Iodine Solution"
+            data-desc="Broad-spectrum antiseptic applied to prevent infection."
+            data-icon="&#x1F7E4;">
+            <span class="kit-item-icon">&#x1F7E4;</span>
+            <span class="kit-item-label">Iodine</span>
+        </div>
+            <div class="kit-item"
+            data-name="Saline Wash"
+            data-desc="Sterile salt-water to flush debris from wounds and eyes."
+            data-icon="&#x1F4A7;">
+            <span class="kit-item-icon">&#x1F4A7;</span>
+            <span class="kit-item-label">Saline</span>
+            </div>
+                <div class="kit-item"
+                data-name="Cotton Balls"
+                data-desc="Soft cotton to apply antiseptic or clean wound areas."
+                data-icon="&#x2601;&#xFE0F;">
+                <span class="kit-item-icon">&#x2601;&#xFE0F;</span>
+                <span class="kit-item-label">Cotton</span>
+                </div>
+                    <div class="kit-item"
+                    data-name="Cotton Swabs"
+                    data-desc="For precise cleaning of small wounds and tight areas."
+                    data-icon="&#x1F50D;">
+                    <span class="kit-item-icon">&#x1F50D;</span>
+                    <span class="kit-item-label">Swabs</span>
+                    </div>
+    </div>
+</div>
+
+    <!-- Row 3: Tools -->
+    <div>
+        <div class="kit-row-label">Tools &amp; Equipment</div>
+        <div class="kit-row">
+            <div class="kit-item"
+                data-name="Medical Scissors"
+                data-desc="Blunt-tipped scissors to cut tape and bandages safely."
+                data-icon="&#x2702;&#xFE0F;">
+                <span class="kit-item-icon">&#x2702;&#xFE0F;</span>
+                <span class="kit-item-label">Scissors</span>
+            </div>
+            <div class="kit-item"
+                data-name="Tweezers"
+                data-desc="Stainless steels tweezers to remove splinters and debris."
+                data-icon="&#x1F962;">
+                <span class="kit-item-icon">&#x1F962;</span>
+                <span class="kit-item-label">Tweezers</span>
+            </div>
+            <div class="kit-item"
+                data-name="Disposable Gloves"
+                data-desc="Latex-free gloves to precent cross-contamination."
+                data-icon="&#x1F9E4;">
+                <span class="kit-item-icon">&#x1F9E4;</span>
+                <span class="kit-item-label">Gloves</span>
+            </div>
+            <div class="kit-item"
+                data-name="Thermometer"
+                data-desc="Checks body temperature to detect fever and infection."
+                data-icon="&#x1F321;&#xFE0F;">
+                <span class="kit-item-icon">&#x1F321;&#xFE0F;</span>
+                <span class="kit-item-label">Thermometer</span>
+            </div>
+            <div class="kit-item"
+            data-name="Penlight Torch"
+            data-desc="Small torch to inspect wounds and check pupil response."
+            data-icon="&#x1F526;">
+            <span class="kit-item-icon">&#x1F526;</span>
+            <span class="kit-item-label">Torch</span>
+            </div>
+    </div>
+</div>
+
+    <!-- Row 4: Medications -->
+     <div>
+        <div class="kit-row-label">Medications &amp; Treatment</div>
+        <div class="kit-row">
+            <div class="kit-item"
+            data-name="Pain Relievers"
+            data-desc="Paracetamol or ibuprofen to reduce pain and fever."
+            data-icon="&#x1F48A;">
+            <span class="kit-item-icon">&#x1F48A;</span>
+            <span class="kit-item-label">Pain Relief</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Antihistamine"
+            data-desc="Treats allergic reactions, insect bites, and rashes."
+            data-icon="&#x1F489;">
+            <span class="kit-item-icon">&#x1F489;</span>
+            <span class="kit-item-label">Antihistamine</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Burn Gel"
+            data-desc="Cooling hydrogel for minor burns to relieve pain."
+            data-icon="&#x1F9CA;">
+            <span class="kit-item-icon">&#x1F9CA;</span>
+            <span class="kit-item-label">Burn Gel</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Eye Wash"
+            data-desc="Sterile solution to flush debris and chemicals from eyes."
+            data-icon="&#x1F441;&#xFE0F;">
+            <span class="kit-item-icon">&#x1F441;&#xFE0F;</span>
+            <span class="kit-item-label">Eye Wash</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Elastic Bandage"
+            data-desc="Compression bandage to support sprains and reduce swelling."
+            data-icon="&#x1FAD9;">
+            <span class="kit-item-icon">&#x1FAD9;</span>
+            <span class="kit-item-label">Elastic Band</span>
+            </div>
+        </div>
+     </div>
+
+    <!-- Row 5: Emergency -->
+     <div>
+        <div class="kit-row-label">Emergency &amp; Safety</div>
+        <div class="kit-row">
+            <div class="kit-item"
+            data-name="CPR Face Shield"
+            data-desc="One-way valve barrier for safe rescue breathing during CPR."
+            data-icon="&#x1F637;">
+            <span class="kit-item-icon">&#x1F637;</span>
+            <span class="kit-item-label">CPR Shield</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Emergency Blanket"
+            data-desc="Reflective mylar blanket retaining 90% body heat. Treats shock."
+            data-icon="&#x1FA99;">
+            <span class="kit-item-icon">&#x1FA99;</span>
+            <span class="kit-item-label">Foil Blanket</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Triangular Bandage"
+            data-desc="Multi-purpose cloth used as an arm sling or broad bandage."
+            data-icon="&#x1F4D0;">
+            <span class="kit-item-icon">&#x1F4D0;</span>
+            <span class="kit-item-label">Sling</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="Safety Pins"
+            data-desc="Fasten triangular bandages and slings securely in place."
+            data-icon="&#x1F4CC;">
+            <span class="kit-item-icon">&#x1F4CC;</span>
+            <span class="kit-item-label">Safety Pins</span>
+            </div>
+
+            <div class="kit-item"
+            data-name="First Aid Manual"
+            data-desc="Illustrated step-by-step guide for treating emergencies."
+            data-icon="&#x1F4D6;">
+            <span class="kit-item-icon">&#x1F4D6;</span>
+            <span class="kit-item-label">Manual</span>
+            </div>
+        </div>
+     </div>
+                        </div>><!-- end kit-contents -->
+                         <div class="kit-base-strip"></div>
+                         </div><!-- end kit-body -->
+                         <div class="kit-side-shadow"></div>
+                </div><!-- end kit-outer -->
+
+    <!-- Info  Panel -->
+     <div class="kit-info-panel" id="kitPanel">
+        <div class="kit-info-icon" id="kitIcon">&#x1F3E5;</div>
+        <h3 class="kit-info-name" id="kitName">Click an item</h3>
+        <p class="kit-info-hint" id="kitHont">
+            Select any item to learn what it does
+        </p>
+        <p class="kit-info-desc" id="kitDesc" style="display: none;"></p>
+     </div>
+            </div><!-- end medkit-wrapper -->
+        </div>
+        </section>
+
+        <!-- Steps in First Aid -->
+<section class="steps-firstaid" id="steps">
+
+    <div class="container">
+
+        <div class="section-header">
+            <h2 class="section-title">Steps in First Aid</h2>
+            <p class="section-description">Follow these basic steps in an emergency situation.</p>
+        </div>
+
+        <div class="step-grid">
+
+            <!-- Step 1 -->
+            <div class="step-card">
+
+                <div class="step-img">
+                    <img src="first aid 1.jpg" alt="Check Surroundings">
+                </div>
+
+                <div class="step-content">
+                    <h3 class="step-title">1. Check the Situation</h3>
+                    <p class="step-description">
+                        Make sure the area is safe before helping the injured person.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step-card">
+
+                <div class="step-img">
+                    <img src="first aid 2.jpg" alt="Call for Help">
+                </div>
+
+                <div class="step-content">
+                    <h3 class="step-title">2. Call for Help</h3>
+                    <p class="step-description">
+                        Contact emergency services immediately or ask someone nearby to help.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step-card">
+
+                <div class="step-img">
+                    <img src="first aid 3.jpg" alt="Check for responsiveness">
+                </div>
+
+                <div class="step-content">
+                    <h3 class="step-title">3. Check for responsiveness.</h3>
+                    <p class="step-description">
+                        Check for responsiveness, breathing, life-threatening bleeding or other life-threatening conditions using shout-tap-shout.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Step 4 -->
+             <div class="step-card">
+
+                <div class="step-img">
+                    <img src="first aid 4.jpg" alt="Apply First Aid or CPR">
+                </div>
+
+                <div class="step-content">
+                    <h3 class="step-title">4. Apply First Aid or CPR.</h3>
+                    <p class="step-description">
+                        Apply basic first aid techniques to help control bleeding, protect injuries, and keep the person stable until professional help arrives.
+                    </p>
+                </div>
+             </div>
+
+            <!-- Step 5 -->
+             <div class="step-card">
+
+                <div class="step-img">
+                    <img src="first aid 5.jpg" alt="Continue Care Until Help Arrives">
+                </div>
+
+                <div class="step-content">
+                    <h3 class="step-title">5. Continue Care Until Help Arrives.</h3>
+                    <p class="step-description">
+                        Monitor the person’s condition, keep them comfortable, and stay with them until emergency services arrive.
+                    </p>
+                </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CPR Guide -->
+    <section class="cpr-guide" id="cpr">
+        <div class="container">
+
+            <div class="section-header">
+                <h2 class="section-title">Step-by-Step CPR Guide</h2>
+                <p class="section-description">Follow these simple steps during an emergency.</p>
+            </div>
+
+            <div class="cpr-grid">
+
+            <!-- Row 1 -->
+            <div class="cpr-card">
+                <img src="cpr1.jpg" alt="Check responsiveness">
+                <h3>1. Check Responsiveness</h3>
+                <p>Check if the person is responsive. Tap and shout. <br> Call emergency services immediately (e.g., 998/999 depending on country) or ask someone nearby to call.</p>
+            </div>
+
+            <div class="cpr-card">
+                <img src="cpr2.jpg" alt="Position the Person">
+                <h3>2. Position the Person</h3>
+                <p>Kneel beside the person. Place them on their back on a firm, flat surface.</p>
+            </div>
+
+            <div class="cpr-card">
+                <img src="cpr3.jpg" alt="Hand & Body Position">
+                <h3>3. Hand & Body Positon</h3>
+                <p>Prepare for compressions:<br>
+                    Place two hands in the center of the chest.<br>
+                    Keep shoulders directly above hands.<br>
+                    Lock your elbows straight.</p>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="cpr-card">
+                <img src="cpr4.jpg" alt="Start Chest compressions">
+                <h3>4. Start Chest Compressions</h3>
+                <p>Begin CPR compressions:<br>
+                    Push hard and fast.<br>
+                    Depth: at least 2 inches.<br>
+                    Rate: 100–120 compressions per minute.<br>
+                    Do 30 compressions at a time.<br>
+                    Let the chest fully return after each push.</p>
+            </div>
+
+            <div class="cpr-card">
+                <img src="cpr5.jpg" alt="Give Rescue breaths">
+                <h3>5. Give Rescue Breaths</h3>
+                <p>Open airway using head-tilt / chin-lift<br>
+                    Pinch nose shut<br>
+                    Give 2 breaths<br>
+                    Each breath should last about 1 second<br>
+                    Watch for chest rise before the next breath<br><br>
+
+                    <span class="warning">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        If chest doesn’t rise, reposition head and try again.
+                    </span>
+                </p>
+            </div>
+
+            <div class="cpr-card">
+                <img src="cpr6.jpg" alt="Continue CPR + Automated External Defibrillator">
+                <h3>6. Continue CPR + Automated External Defibrillator</h3>
+                <p>Continue cycles of:<br>
+                    30 compressions + 2 breaths<br>
+                    Keep interruptions under 10 seconds<br>
+                    Use an AED (defibrillator) as soon as available<br>
+                    Continue until help arrives or the person recovers</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <!-- Footer -->
+     <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FirstAidBasics</h3>
+
+                    <p style="color: var(--buttons); margin-bottom: 20px;">FirstAidBasics is an educational and awareness website designed to help you learn essential first aid skills. Our goal is to empower everyone to respond confidently in emergencies and potentially save lives.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column" id="hotlines">
+                <h3>UAE Emergency Hotlines</h3>
+
+                <ul class="footer-links">
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-truck-medical"></i>
+                Ambulance — 998
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-fire-extinguisher"></i>
+                Fire Department — 997
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-shield-halved"></i>
+                Police — 999
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-phone"></i>
+                Non-Emergency Help — 901
+            </a>
+        </li>
+    </ul>
+</div>
+
+                <div class="footer-column">
+                    <h3>Disclaimer</h3>
+
+<p class="footer-subtitle">
+    <strong>Important Information:</strong>
+</p>
+
+<p style="color: var(--coffee-accent); margin-bottom: 20px;">
+    This website is for educational purposes only and is not a substitute for professional medical training or emergency services.
+</p>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 FirstAidBasics. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!--Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
